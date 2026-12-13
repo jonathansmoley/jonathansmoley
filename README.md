@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"It is never too late to be what you might have been."</p>
+<p>"I have friends in overalls whose friendship I would not swap for the favor of the kings of the world."</p>
 
-<p>- George Eliot</p>
+<p>- Thomas Edison</p>
