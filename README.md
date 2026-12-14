@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"I have friends in overalls whose friendship I would not swap for the favor of the kings of the world."</p>
+<p>"Remember that a gesture of friendship, no matter how small, is always appreciated."</p>
 
-<p>- Thomas Edison</p>
+<p>- H. Jackson Brown Jr.</p>
