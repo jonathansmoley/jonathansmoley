@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Remember that a gesture of friendship, no matter how small, is always appreciated."</p>
+<p>"He who hath many friends hath none."</p>
 
-<p>- H. Jackson Brown Jr.</p>
+<p>- Aristotle</p>
