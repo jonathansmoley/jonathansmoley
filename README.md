@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"How is it possible to find meaning in a finite world, given my waist and shirt size?"</p>
+<p>"Love is a friendship set to music."</p>
 
-<p>- Woody Allen</p>
+<p>- Joseph Campbell</p>
