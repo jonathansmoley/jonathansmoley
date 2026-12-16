@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"He who hath many friends hath none."</p>
+<p>"How is it possible to find meaning in a finite world, given my waist and shirt size?"</p>
 
-<p>- Aristotle</p>
+<p>- Woody Allen</p>
