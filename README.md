@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Love is a friendship set to music."</p>
+<p>"Through pride we are ever deceiving ourselves. But deep down below the surface of the average conscience a still, small voice says to us, something is out of tune."</p>
 
-<p>- Joseph Campbell</p>
+<p>- Carl Jung</p>
