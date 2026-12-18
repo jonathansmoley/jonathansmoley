@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Through pride we are ever deceiving ourselves. But deep down below the surface of the average conscience a still, small voice says to us, something is out of tune."</p>
+<p>"More often than not, anger is actually an indication of weakness rather than of strength."</p>
 
-<p>- Carl Jung</p>
+<p>- Dalai Lama</p>
