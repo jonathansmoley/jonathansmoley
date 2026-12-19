@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"More often than not, anger is actually an indication of weakness rather than of strength."</p>
+<p>"Sweet is the memory of distant friends! Like the mellow rays of the departing sun, it falls tenderly, yet sadly, on the heart."</p>
 
-<p>- Dalai Lama</p>
+<p>- Washington Irving</p>
