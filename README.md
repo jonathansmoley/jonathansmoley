@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Sweet is the memory of distant friends! Like the mellow rays of the departing sun, it falls tenderly, yet sadly, on the heart."</p>
+<p>"Time changes everything except something within us which is always surprised by change."</p>
 
-<p>- Washington Irving</p>
+<p>- Thomas Hardy</p>
