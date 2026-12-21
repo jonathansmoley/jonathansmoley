@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Time changes everything except something within us which is always surprised by change."</p>
+<p>"You can do it if you believe you can!"</p>
 
-<p>- Thomas Hardy</p>
+<p>- Napoleon Hill</p>
