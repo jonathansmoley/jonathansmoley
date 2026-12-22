@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"You can do it if you believe you can!"</p>
+<p>"Happiness is a perfume you cannot pour on others without getting a few drops on yourself."</p>
 
-<p>- Napoleon Hill</p>
+<p>- Ralph Waldo Emerson</p>
