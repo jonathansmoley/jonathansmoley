@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Happiness is a perfume you cannot pour on others without getting a few drops on yourself."</p>
+<p>"Love at first sight is easy to understand; it's when two people have been looking at each other for a lifetime that it becomes a miracle."</p>
 
-<p>- Ralph Waldo Emerson</p>
+<p>- Amy Bloom</p>
