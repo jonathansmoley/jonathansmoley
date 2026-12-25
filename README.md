@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Happiness can exist only in acceptance."</p>
+<p>"Whatever you do in life, surround yourself with smart people who'll argue with you."</p>
 
-<p>- George Orwell</p>
+<p>- John Wooden</p>
