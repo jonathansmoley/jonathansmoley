@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Whatever you do in life, surround yourself with smart people who'll argue with you."</p>
+<p>"Technology is anything that wasn't around when you were born."</p>
 
-<p>- John Wooden</p>
+<p>- Man Ray</p>
