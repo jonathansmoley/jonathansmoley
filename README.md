@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Technology is anything that wasn't around when you were born."</p>
+<p>"You know you're in love when you can't fall asleep because reality is finally better than your dreams."</p>
 
-<p>- Man Ray</p>
+<p>- Dr. Seuss</p>
