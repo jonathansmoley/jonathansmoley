@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"You know you're in love when you can't fall asleep because reality is finally better than your dreams."</p>
+<p>"If you set out to be liked, you would be prepared to compromise on anything at any time, and you would achieve nothing."</p>
 
-<p>- Dr. Seuss</p>
+<p>- Margaret Thatcher</p>
