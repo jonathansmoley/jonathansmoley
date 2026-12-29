@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"If you set out to be liked, you would be prepared to compromise on anything at any time, and you would achieve nothing."</p>
+<p>"Wisdom has its root in goodness, not goodness its root in wisdom."</p>
 
-<p>- Margaret Thatcher</p>
+<p>- Ralph Waldo Emerson</p>
