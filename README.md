@@ -71,6 +71,6 @@
 
 ## 📯 How about a daily inspirational quote?
 
-<p>"Not all those who wander are lost."</p>
+<p>"Be slow of tongue and quick of eye."</p>
 
-<p>- J. R. R. Tolkien</p>
+<p>- Miguel de Cervantes</p>
